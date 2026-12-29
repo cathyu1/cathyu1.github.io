@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7968b8">
+<meta name="description" content="Cathy Yu — Data Analyst building toward Applied AI Engineering. RAG, agent systems, and AI products grounded in real business data.">
+<title>Cathy Yu · Data Analyst → Applied AI Engineering</title>
+<link rel="icon" href="favicon.png">
+<style>
+:root{--bg:#f7f7fb;--card:#fff;--ink:#28354a;--muted:#68758c;--line:#e8eaf1;--lav:#eeeaff;--purple:#7968b8;--deep:#62529d;--mint:#e5f5ef;--green:#35705a;--peach:#fff0e6;--amber:#9a6224}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--deep);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:auto;padding:28px 22px 56px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.brand{font-weight:850;font-size:18px}.brand span{color:var(--purple)}
+.navlinks{display:flex;gap:20px;font-size:14px;font-weight:650}
+.hero{background:linear-gradient(115deg,#f0edff,#eaf7f2);border:1px solid var(--line);border-radius:24px;padding:44px 40px}
+.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:850;color:#7566aa}
+h1{font-size:44px;line-height:1.12;margin:12px 0 14px;max-width:760px}
+h1 em{font-style:normal;color:var(--deep)}
+.lede{font-size:18px;color:#46536a;max-width:720px;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;border-radius:12px;padding:12px 20px;font-size:14px;font-weight:800;background:var(--purple);color:#fff}
+.btn:hover{text-decoration:none;background:var(--deep)}
+.btn.secondary{background:#fff;color:var(--deep);border:1px solid #d9d2f2}
+section{margin-top:52px}
+h2{font-size:27px;margin:6px 0 8px}
+.sub{color:var(--muted);max-width:720px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:24px;display:flex;flex-direction:column}
+.card h3{margin:10px 0 8px;font-size:20px}
+.card p{color:#46536a;font-size:15px;margin:0 0 14px}
+.status{align-self:flex-start;font-size:11px;font-weight:850;letter-spacing:.08em;border-radius:30px;padding:5px 11px}
+.status.live{background:var(--mint);color:var(--green)}
+.status.building{background:var(--peach);color:var(--amber)}
+.status.planned{background:var(--lav);color:var(--deep)}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.tag{font-size:12px;font-weight:700;background:#f2f0fb;color:#6c5ba6;border-radius:30px;padding:4px 10px}
+.card .links{margin-top:16px;font-size:14px;font-weight:750;display:flex;gap:18px;flex-wrap:wrap}
+.proves{font-size:14px;background:#f8f7fd;border-radius:12px;padding:12px 14px;margin:0 0 14px;color:#46536a}
+.proves b{color:var(--deep)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skillbox{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:22px}
+.skillbox h3{margin:0 0 12px;font-size:16px}
+.skillbox ul{margin:0;padding-left:19px;color:#46536a;font-size:15px}
+.exp{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:26px}
+.exp h3{margin:0 0 4px;font-size:19px}.exp .meta{color:var(--muted);font-size:14px;margin-bottom:12px}
+.exp ul{margin:0;padding-left:19px;color:#46536a}
+.contact{background:linear-gradient(115deg,#f0edff,#eaf7f2);border:1px solid var(--line);border-radius:24px;padding:38px 40px;text-align:left}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:52px}
+@media(max-width:640px){h1{font-size:32px}.hero,.contact{padding:30px 24px}.wrap{padding:20px 15px 44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="brand">Cathy Yu <span>·</span> Portfolio</div>
+  <div class="navlinks">
+    <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">DATA ANALYST → APPLIED AI ENGINEERING · HOUSTON, TX</div>
+  <h1>I turn business data into <em>AI products people can actually use.</em></h1>
+  <p class="lede">I'm Cathy Yu, a Data Analyst at the City of Sugar Land with years of Python, SQL, and Power BI work behind me — forecasting, dashboards, GIS analysis. Now I'm building the engineering side: RAG systems, agent workflows, and AI tools whose numbers you can trace back to their source.</p>
+  <div class="cta">
+    <a class="btn" href="#projects">See my projects</a>
+    <a class="btn secondary" href="https://www.linkedin.com/in/chuying-cathy-yu">LinkedIn</a>
+    <a class="btn secondary" href="https://github.com/cathyu1">GitHub</a>
+    <a class="btn secondary" href="mailto:yuchuying@hotmail.com">Email me</a>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="eyebrow">PORTFOLIO PROJECTS</div>
+  <h2>Three projects, one story</h2>
+  <p class="sub">Each project builds on the last: first an AI application, then agent architecture, then the capstone that combines AI with the business-data work I already do professionally. I publish as I build — statuses below are honest.</p>
+  <div class="grid">
+
+    <article class="card">
+      <span class="status building">● BUILDING NOW</span>
+      <h3>1 · AI Knowledge Assistant</h3>
+      <p>Upload documents and ask questions in plain language. Answers come with source citations you can click and verify — no citation, no claim.</p>
+      <p class="proves"><b>Proves:</b> end-to-end AI product development, from document ingestion and embeddings to a chat interface people trust.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">PostgreSQL</span><span class="tag">Answer Evaluation</span></div>
+    </article>
+
+    <article class="card">
+      <span class="status planned">○ PLANNED</span>
+      <h3>2 · Multi-Agent Workflow System</h3>
+      <p>An agent system that plans multi-step enterprise tasks, calls tools, coordinates sub-agents, and pauses for human approval before anything sensitive happens. Every step is visible in an execution trace.</p>
+      <p class="proves"><b>Proves:</b> agent architecture design — planning, shared state, retries, and human-in-the-loop control — not just calling a chatbot API.</p>
+      <div class="tags"><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">Tool Calling</span><span class="tag">Human Approval</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span></div>
+    </article>
+
+    <article class="card">
+      <span class="status planned">○ CAPSTONE</span>
+      <h3>3 · AI Business Operations Agent</h3>
+      <p>Ask business questions in natural language. The agent chooses authorized tools, queries a simulated operations database, and answers with charts — every number traceable to its SQL and metric definition.</p>
+      <p class="proves"><b>Proves:</b> the combination employers actually need — data analytics judgment plus AI agents, databases, and product design, deployed on Azure.</p>
+      <div class="tags"><span class="tag">Natural Language → SQL</span><span class="tag">LangGraph</span><span class="tag">Business Metrics</span><span class="tag">Visualization</span><span class="tag">Traceability</span><span class="tag">Azure</span></div>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">ALREADY SHIPPED</div>
+  <h2>Live work you can open today</h2>
+  <p class="sub">Small, finished, and deployed — because shipping matters more than starting.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="status live">● LIVE</span>
+      <h3>AI Engineer Academy</h3>
+      <p>My own learning platform for the transition into AI engineering: 14 step-by-step lessons with the reasoning behind each step, progress tracking, personal notes, study timer, and offline install support. Built, deployed, and iterated in public.</p>
+      <div class="tags"><span class="tag">GitHub Pages</span><span class="tag">PWA</span><span class="tag">JavaScript</span></div>
+      <div class="links"><a href="https://cathyu1.github.io/ai-engineer-academy/">Open the site →</a><a href="https://github.com/cathyu1/ai-engineer-academy">Source code</a></div>
+    </article>
+    <article class="card">
+      <span class="status live">● LIVE</span>
+      <h3>Electronic Wardrobe Skill</h3>
+      <p>An open-source AI skill that turns photos of your clothes into a searchable wardrobe with daily outfit recommendations, try-on styling, and travel packing lists.</p>
+      <div class="tags"><span class="tag">AI Skill</span><span class="tag">Open Source</span><span class="tag">Product Design</span></div>
+      <div class="links"><a href="https://github.com/cathyu1/electronic-wardrobe-skill">View on GitHub →</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">SKILLS</div>
+  <h2>What I bring</h2>
+  <div class="skills">
+    <div class="skillbox">
+      <h3>Data &amp; Analytics — professional</h3>
+      <ul><li>Python &amp; R (5–7 years)</li><li>SQL &amp; data modeling</li><li>Power BI dashboards</li><li>Forecasting &amp; A/B testing</li><li>GIS / ArcGIS spatial analysis</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>AI Engineering — building now</h3>
+      <ul><li>LLM APIs &amp; prompt design</li><li>RAG &amp; vector search</li><li>LangGraph agent workflows</li><li>MCP tool integration</li><li>AI answer evaluation</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Engineering</h3>
+      <ul><li>FastAPI backends</li><li>PostgreSQL</li><li>Git &amp; GitHub workflows</li><li>Automated testing (pytest)</li><li>Cloud deployment (Azure)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="eyebrow">EXPERIENCE</div>
+  <h2>Where the data judgment comes from</h2>
+  <div class="exp">
+    <h3>Data Analyst (formerly Data Consultant) · City of Sugar Land</h3>
+    <div class="meta">January 2024 – Present · Sugar Land, Texas</div>
+    <ul>
+      <li>Built a utilities month-over-month expenditure report in Power BI, allocating a three-year SQL-based average into revised budgets and validating against actuals.</li>
+      <li>Developed fire department dashboards covering inspection and operational metrics for leadership decisions.</li>
+      <li>Applied GIS mapping and demographic analysis (ArcGIS Online &amp; Pro) to support city planning questions.</li>
+      <li>Known for metric definitions people can audit — the same traceability standard I now build into AI systems.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="eyebrow">LET'S TALK</div>
+  <h2>Looking for someone who speaks both data and AI?</h2>
+  <p class="sub" style="margin-bottom:20px">I'm interested in Applied AI, AI product, and data roles where analytics depth and AI engineering meet. The fastest way to reach me is email or LinkedIn.</p>
+  <div class="cta" style="margin-top:0">
+    <a class="btn" href="mailto:yuchuying@hotmail.com">yuchuying@hotmail.com</a>
+    <a class="btn secondary" href="https://www.linkedin.com/in/chuying-cathy-yu">LinkedIn</a>
+    <a class="btn secondary" href="https://github.com/cathyu1">GitHub</a>
+  </div>
+</section>
+
+<footer>© Cathy Yu · Houston, Texas · Built and deployed with GitHub Pages</footer>
+</div>
+</body>
+</html>
